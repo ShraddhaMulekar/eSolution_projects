@@ -4,8 +4,5 @@
     box-sizing:border-box;
 }
 h1{
-    font-size: 2rem;
-    color: #d91818;
-    text-align: center;
-    margin-top: 20px;
+    font-family: "Roboto", sans-serif;
 }
